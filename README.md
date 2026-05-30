@@ -20,25 +20,7 @@ Wi-Fi, Bluetooth, audio, brightness, media player and more — one click away.
 ---
 
 ## Screenshot / Ekran Görüntüsü
-
-> Replace with your actual screenshot: `![Control Center](screenshots/preview.png)`
-
-```
-╭─────────────────────────────────────────────╮
-│  ⊞  Cinnamon Control Center                 │
-├──────────┬──────────┬──────────┬────────────┤
-│  📶 Wi-Fi│ 🔵  BT  │ 🔕 Focus │ 🌙  Dark   │
-│   ON  ▼  │  ON   ▼ │   off    │   off      │
-├──────────┴──────────┴──────────┴────────────┤
-│  🎵  Now Playing                            │
-│  ◀◀   ▶   ▶▶        Artist — Song Title    │
-├─────────────────────────────────────────────┤
-│  🔊 Volume      ████████░░░░  68%    mute   │
-│  ☀️  Brightness  ██████░░░░░░  54%          │
-├──────────┬──────────┬──────────┬────────────┤
-│  🔗 Share│  🖥 Display│ 📷 Shot │ 🔈 Output  │
-╰──────────┴──────────┴──────────┴────────────╯
-```
+![Control Center](/preview.png)
 
 ---
 
