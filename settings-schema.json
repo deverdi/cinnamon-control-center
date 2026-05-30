@@ -1,0 +1,96 @@
+{
+    "section-colors": {
+        "type": "section",
+        "description": "Colors & Style"
+    },
+    "use-panel-colors": {
+        "type": "checkbox",
+        "default": true,
+        "description": "Auto-match panel colors & transparency"
+    },
+    "menu-bg-color": {
+        "type": "colorchooser",
+        "default": "rgba(35, 35, 35, 0.7)",
+        "description": "Main Menu Background",
+        "dependency": "!use-panel-colors"
+    },
+    "card-bg-color": {
+        "type": "colorchooser",
+        "default": "rgba(255, 255, 255, 0.1)",
+        "description": "Card/Button Background",
+        "dependency": "!use-panel-colors"
+    },
+    "card-hover-bg-color": {
+        "type": "colorchooser",
+        "default": "rgba(255, 255, 255, 0.16)",
+        "description": "Card Hover Background",
+        "dependency": "!use-panel-colors"
+    },
+    "modal-bg-color": {
+        "type": "colorchooser",
+        "default": "rgba(35, 35, 35, 0.85)",
+        "description": "Modal/Submenu Background",
+        "dependency": "!use-panel-colors"
+    },
+    "text-color": {
+        "type": "colorchooser",
+        "default": "rgba(255, 255, 255, 1.0)",
+        "description": "Text Color",
+        "dependency": "!use-panel-colors"
+    },
+    "border-color": {
+        "type": "colorchooser",
+        "default": "rgba(255, 255, 255, 0.15)",
+        "description": "Border Color",
+        "dependency": "!use-panel-colors"
+    },
+    "section-effects": {
+        "type": "section",
+        "description": "Effects"
+    },
+    "blur-enabled": {
+        "type": "checkbox",
+        "default": true,
+        "description": "Background blur — based on Blur My Shell by Aurélien Hamy, Cinnamon port by Kevin Langman"
+    },
+    "section-radius": {
+        "type": "section",
+        "description": "Card Border Radius"
+    },
+    "radius-1x1": {
+        "type": "spinbutton",
+        "default": 28,
+        "min": 0,
+        "max": 40,
+        "step": 1,
+        "units": "px",
+        "description": "1x1 card border radius"
+    },
+    "radius-1x2": {
+        "type": "spinbutton",
+        "default": 28,
+        "min": 0,
+        "max": 50,
+        "step": 1,
+        "units": "px",
+        "description": "1x2 card border radius"
+    },
+    "radius-2x2": {
+        "type": "spinbutton",
+        "default": 28,
+        "min": 0,
+        "max": 60,
+        "step": 1,
+        "units": "px",
+        "description": "2x2 card border radius"
+    },
+    "radius-1x4": {
+        "type": "spinbutton",
+        "default": 28,
+        "min": 0,
+        "max": 50,
+        "step": 1,
+        "units": "px",
+        "description": "1x4 slider card border radius"
+    }
+}

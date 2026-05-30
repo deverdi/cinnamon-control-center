@@ -1,0 +1,316 @@
+.control-center-menu {
+    background-color: transparent; /* Set dynamically in JS */
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 42px;
+    color: inherit;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+    padding: 18px;
+}
+
+.control-center-box {
+    background-color: transparent; /* Set dynamically in JS */
+    border-radius: 39px;
+    border: 0.5px solid rgba(255, 255, 255, 0.05);
+}
+
+.control-center-button {
+    background-color: rgba(255, 255, 255, 0.08);
+    border-radius: 22px;
+    color: inherit;
+    transition-property: background-color;
+    transition-duration: 300ms;
+}
+
+.control-center-button-active {
+    background-color: #007aff;
+    color: white;
+}
+
+.control-center-body-btn {
+    border-radius: 12px;
+    transition-duration: 150ms;
+}
+
+.control-center-body-btn:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.control-center-secondary-button {
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 12px;
+    color: inherit;
+    min-height: 30px;
+    padding: 0 12px;
+}
+
+
+.control-center-secondary-button:hover {
+    background-color: rgba(255, 255, 255, 0.18);
+}
+
+.control-center-button-disabled,
+.control-center-button:disabled,
+.control-center-secondary-button:disabled {
+    opacity: 0.38;
+    color: rgba(255, 255, 255, 0.55);
+}
+
+.control-center-chevron {
+    opacity: 0.4;
+    margin-right: 4px;
+}
+
+.control-center-network-row {
+    border-radius: 10px;
+    padding: 9px 10px;
+}
+
+.control-center-network-row:hover {
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+.control-center-row-expanded {
+    background-color: rgba(255, 255, 255, 0.12);
+    border-radius: 14px;
+    padding-bottom: 8px;
+}
+
+.control-center-row-unavailable {
+    opacity: 0.45;
+}
+
+.control-center-row-detail {
+    background-color: rgba(0, 0, 0, 0.14);
+    border-radius: 12px;
+    padding: 8px 10px;
+}
+
+.control-center-password-entry {
+    background-color: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 9px;
+    color: inherit;
+    min-height: 32px;
+    padding: 0 10px;
+}
+
+.control-center-join-button {
+    background-color: #007aff;
+    border-radius: 9px;
+    color: white;
+    font-weight: 700;
+    min-height: 32px;
+    padding: 0 12px;
+}
+
+.control-center-join-button:hover {
+    background-color: #1b8cff;
+}
+
+.control-center-inline-success {
+    color: #30d158;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.control-center-inline-error {
+    color: #ff453a;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.control-center-media-controls {
+    spacing: 8px;
+}
+
+.control-center-media-button {
+    background-color: rgba(255, 255, 255, 0.12);
+    border-radius: 16px;
+    color: inherit;
+    min-height: 30px;
+    min-width: 30px;
+}
+
+.control-center-media-button:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.control-center-media-button:disabled {
+    opacity: 0.35;
+}
+
+.control-center-slider {
+    height: 26px;
+    -slider-height: 5px;
+    -slider-background-color: rgba(255, 255, 255, 0.2);
+    -slider-active-background-color: white;
+    -slider-border-width: 0px;
+    -slider-handle-radius: 0px;
+}
+
+.control-center-slider-hover {
+    height: 28px;
+    -slider-height: 7px;
+}
+
+.control-center-slider-active {
+    height: 30px;
+    -slider-height: 8px;
+    -slider-active-background-color: #ffffff;
+}
+
+.control-center-media-progress {
+    height: 18px;
+    -slider-height: 4px;
+    -slider-background-color: rgba(255, 255, 255, 0.24);
+    -slider-active-background-color: rgba(255, 255, 255, 0.92);
+    -slider-border-width: 0px;
+    -slider-handle-radius: 0px;
+}
+
+.control-center-media-volume {
+    height: 24px;
+    -slider-height: 5px;
+    -slider-background-color: rgba(255, 255, 255, 0.22);
+    -slider-active-background-color: rgba(255, 255, 255, 0.92);
+    -slider-border-width: 0px;
+    -slider-handle-radius: 0px;
+}
+
+/* Custom styling for labels to match San Francisco font feel */
+.control-center-label-bold {
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.control-center-label-dim {
+    font-size: 11px;
+    opacity: 0.6;
+}
+
+/* Secondary popovers and compact rows */
+.control-center-submenu-panel {
+    background-color: rgba(34, 34, 34, 0.78);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 24px;
+    box-shadow: 0 10px 34px rgba(0, 0, 0, 0.48);
+    color: inherit;
+    padding: 12px;
+}
+
+.control-center-submenu-content {
+    spacing: 8px;
+}
+
+.control-center-submenu-section {
+    spacing: 6px;
+}
+
+.control-center-section-header {
+    color: rgba(255, 255, 255, 0.62);
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 8px 2px;
+}
+
+.control-center-check-row {
+    border-radius: 12px;
+    color: inherit;
+    min-height: 34px;
+    padding: 7px 9px;
+}
+
+.control-center-check-row:hover {
+    background-color: rgba(255, 255, 255, 0.13);
+}
+
+.control-center-check-row:checked,
+.control-center-check-row-active {
+    background-color: rgba(255, 255, 255, 0.16);
+}
+
+.control-center-checkmark {
+    color: #007aff;
+    font-size: 14px;
+    font-weight: 700;
+    min-width: 18px;
+}
+
+.control-center-source-row,
+.control-center-device-row {
+    border-radius: 11px;
+    color: inherit;
+    min-height: 32px;
+    padding: 6px 8px;
+}
+
+.control-center-source-row:hover,
+.control-center-device-row:hover {
+    background-color: rgba(255, 255, 255, 0.13);
+}
+
+.control-center-source-row-active,
+.control-center-device-row-active {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.control-center-source-icon,
+.control-center-device-icon {
+    color: rgba(255, 255, 255, 0.86);
+    icon-size: 16px;
+    min-width: 20px;
+}
+
+.control-center-row-title {
+    color: inherit;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.control-center-row-subtitle {
+    color: rgba(255, 255, 255, 0.58);
+    font-size: 10px;
+}
+
+.control-center-progress {
+    height: 18px;
+    -barlevel-height: 5px;
+    -barlevel-background-color: rgba(255, 255, 255, 0.18);
+    -barlevel-active-background-color: #007aff;
+    -barlevel-border-width: 0px;
+}
+
+.control-center-progress-muted {
+    height: 18px;
+    -barlevel-height: 5px;
+    -barlevel-background-color: rgba(255, 255, 255, 0.16);
+    -barlevel-active-background-color: rgba(255, 255, 255, 0.82);
+    -barlevel-border-width: 0px;
+}
+
+.control-center-pill-button {
+    background-color: rgba(255, 255, 255, 0.13);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: 999px;
+    color: inherit;
+    font-size: 11px;
+    font-weight: 600;
+    min-height: 24px;
+    padding: 0 10px;
+}
+
+.control-center-pill-button:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.control-center-pill-button-active {
+    background-color: #007aff;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    color: white;
+}
+
+.control-center-pill-button:disabled {
+    opacity: 0.38;
+    color: rgba(255, 255, 255, 0.55);
+}

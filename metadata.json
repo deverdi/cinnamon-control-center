@@ -1,0 +1,7 @@
+{
+    "uuid": "control-center@deverdi",
+    "name": "Cinnamon Control Center",
+    "description": "A sleek control center applet for Cinnamon",
+    "icon": "preferences-system-symbolic",
+    "version": "1.0.0"
+}
